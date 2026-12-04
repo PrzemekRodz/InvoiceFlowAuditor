@@ -57,7 +57,7 @@ def build_audit_workbook(
     # Sheet 1: Summary & KPIs
     ws_summary = wb.active
     ws_summary.title = "Summary & KPIs"
-    ws_summary["A1"] = "InvoiceFlowAuditor — ERP Data Quality Report"
+    ws_summary["A1"] = "InvoiceFlowAuditor - ERP Data Quality Report"
     ws_summary["A1"].font = TITLE_FONT
 
     ws_summary["A3"] = "Audit Metrics"
