@@ -1,0 +1,9 @@
+invoice_number,issue_date,contractor_name,contractor_nip,net_amount,vat_rate,gross_amount
+FV/2026/10/001,2026-10-02,Apex Cloud Solutions Sp. z o.o.,526-025-09-95,4500.00,23,5535.00
+FV/2026/10/002,05.10.2026,Nordic Systems S.A.,PL7740001454,"2 000,00",23,"2 460,00"
+FV/2026/10/002,05.10.2026,Nordic Systems S.A.,PL7740001454,2000.00,23,2460.00
+FV/2026/10/003,12/10/2026,Vistula Data Lab Sp. z o.o.,6770065406,1200.00,23,1476.00
+FV/2026/10/004,2026-10-15,Delta Logistics Group,525-234-40-78,3100.00,8,3348.00
+FV/2026/10/005,2026-10-18,Test Invalid NIP Partner,1234567890,950.00,23,1168.50
+FV/2026/10/006,2026-10-21,Krakow Analytics S.A.,9542751368,1000.00,23,1250.00
+FV/2026/10/007,2026-10-25,Apex Cloud Solutions Sp. z o.o.,5260250995,2500.00,23,3075.00
